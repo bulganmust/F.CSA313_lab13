@@ -1,5 +1,5 @@
 import pytest
-from hypothesis import given, settings
+from hypothesis import given, settings, example
 from hypothesis import strategies as st
 
 from calc import letter_grade, gpa, scholarship, total_score
@@ -210,7 +210,21 @@ def test_lab_below_minimum(values, invalid):
 
 
 # P16: Lab above maximum
+@pytest.mark.xfail(
+    strict=True,
+    reason="Known bug: lab=41 is accepted instead of raising ValueError"
+)
 @settings(max_examples=300)
+@example(
+    values={
+        "att": 0,
+        "lab": 0,
+        "quiz1": 0,
+        "quiz2": 0,
+        "exam": 0,
+    },
+    invalid=41,
+)
 @given(valid_components(), above_limit(40))
 def test_lab_above_maximum(values, invalid):
     assert_invalid_component(values, "lab", invalid)

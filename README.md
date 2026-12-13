@@ -236,3 +236,59 @@ calc.py эх кодыг өөрчлөөгүй.
 - [Hypothesis failing test](results/hypothesis-bug.txt)
 - [Bug reproduction](results/bug-reproduction.txt)
 
+
+### B2. Counterexample болон strict xfail
+
+Hypothesis-ийн shrinking үр дүнд илэрсэн
+lab=41 оролтыг @example ашиглан тогтмол
+regression test болгон хадгалсан.
+
+Мэдэгдэж буй алдаатай тестэд:
+
+    @pytest.mark.xfail(strict=True)
+
+тэмдэглэгээ нэмсэн.
+
+strict=True нь алдаа ирээдүйд засагдаж,
+тест амжилттай болсон тохиолдолд XPASS
+үүсгэн тестийн багцыг амжилтгүй болгоно.
+
+Эцсийн бодит үр дүн:
+
+    24 passed, 1 xfailed in 2.70s
+    Line 39/39 = 100.0%
+    Branch 30/30 = 100.0%
+
+| Үзүүлэлт | Үр дүн |
+|---|---:|
+| Нийт тест | 25 |
+| Passed | 24 |
+| Xfailed | 1 |
+| Failed | 0 |
+| Line coverage | 100% |
+| Branch coverage | 100% |
+| Хамрагдаагүй мөр | 0 |
+| Хамрагдаагүй салаа | 0 |
+| Нуугдсан алдаа | Илэрсэн |
+
+Pynguin-тэй харьцуулахад line coverage
+5.1 нэгж хувиар, branch coverage 6.7
+нэгж хувиар өссөн.
+
+Hypothesis нь эх кодын зан төлөвийг
+хуулбарлах бус, спецификацийн шинж
+чанарыг шалгаснаар нуугдсан алдааг
+илрүүлж чадсан.
+
+100% coverage нь бүх мөр болон салааг
+гүйцэтгэсэн гэсэн үг боловч бүх боломжит
+алдааг илрүүлсэн гэсэн баталгаа биш.
+
+calc.py эх кодыг өөрчлөөгүй.
+
+Нотолгоо:
+
+- [Pytest result](results/pytest-hypothesis.txt)
+- [Coverage JSON](results/cov-hypothesis.json)
+- [Coverage percentage](results/covpct-hypothesis.txt)
+
