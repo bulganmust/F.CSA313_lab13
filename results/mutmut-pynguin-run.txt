@@ -1,0 +1,11 @@
+⠋ Generating mutants
+    done in 212ms (1 files mutated, 0 ignored, 0 unmodified)
+⠙ Running stats     ⠹ Running stats⠸ Running stats
+    done
+⠼ Running clean tests
+    done
+⠴ Running forced fail test
+    done
+Running mutation testing
+⠦ 0/107  🎉 0 🫥 0  ⏰ 0  🤔 0  🙁 0  🔇 0  🧙 0⠧ 2/107  🎉 2 🫥 0  ⏰ 0  🤔 0  🙁 0  🔇 0  🧙 0⠇ 13/107  🎉 8 🫥 0  ⏰ 0  🤔 0  🙁 5  🔇 0  🧙 0⠏ 24/107  🎉 10 🫥 0  ⏰ 0  🤔 0  🙁 14  🔇 0  🧙 0⠋ 34/107  🎉 15 🫥 0  ⏰ 0  🤔 0  🙁 19  🔇 0  🧙 0⠙ 42/107  🎉 18 🫥 0  ⏰ 0  🤔 0  🙁 24  🔇 0  🧙 0⠹ 51/107  🎉 22 🫥 0  ⏰ 0  🤔 0  🙁 29  🔇 0  🧙 0⠸ 60/107  🎉 25 🫥 0  ⏰ 0  🤔 0  🙁 35  🔇 0  🧙 0⠼ 69/107  🎉 28 🫥 0  ⏰ 0  🤔 0  🙁 41  🔇 0  🧙 0⠴ 79/107  🎉 35 🫥 0  ⏰ 0  🤔 0  🙁 44  🔇 0  🧙 0⠦ 107/107  🎉 48 🫥 0  ⏰ 0  🤔 0  🙁 59  🔇 0  🧙 0
+95.89 mutations/second

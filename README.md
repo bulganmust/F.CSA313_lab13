@@ -292,3 +292,44 @@ calc.py эх кодыг өөрчлөөгүй.
 - [Coverage JSON](results/cov-hypothesis.json)
 - [Coverage percentage](results/covpct-hypothesis.txt)
 
+
+## Нэмэлт даалгавар 1 — Mutation testing
+
+### Ашигласан хэрэгсэл
+
+- Mutmut 3.10.0
+- Python 3.14.4
+- Target module: calc.py
+- Нийт мутаци: 107
+- Тестийн багц бүрийг тусад нь ажиллуулсан.
+- Туршилт бүрийн өмнө mutation cache устгасан.
+
+### Туршилтын үр дүн
+
+| Арга | Line coverage | Branch coverage | Killed | Survived | Mutation score |
+|---|---:|---:|---:|---:|---:|
+| Pynguin | 94.9% | 93.3% | 48 | 59 | 44.86% |
+| Hypothesis | 100% | 100% | 74 | 33 | 69.16% |
+| ChatGPT | 100% | 100% | 82 | 25 | 76.64% |
+| Gemini | 100% | 100% | 81 | 26 | 75.70% |
+
+Mutation score = Killed / Total * 100
+
+### Дүгнэлт
+
+Pynguin өндөр coverage авсан боловч 107 мутациас
+зөвхөн 48-ыг илрүүлсэн.
+Hypothesis нь property-based тестээр 74 мутаци илрүүлсэн.
+ChatGPT 82, Gemini 81 мутаци илрүүлсэн.
+100% coverage нь бүх алдааг илрүүлэх баталгаа биш.
+Спецификацид тулгуурласан assertion болон boundary
+тестүүд нь алдаа илрүүлэх чадварыг сайжруулдаг.
+Strict xfail тестүүд XPASS болох үед мутацийг
+илрүүлэхэд нөлөөлөх боломжтой.
+ChatGPT өмнөх Hypothesis туршилтын мэдээллийг мэдэж
+байсан нь харьцуулалтын хязгаарлалт юм.
+Equivalent mutant байгаа эсэхийг тусад нь тогтоогоогүй.
+
+Бодит үр дүнг results/mutmut-*.txt болон
+results/mutmut-*-stats.json файлуудад хадгалсан.
+
