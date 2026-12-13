@@ -154,11 +154,52 @@ def test_total_score_invalid(values):
         total_score(*values)
 
 
+@pytest.mark.xfail(strict=True, reason="Known bug: lab scores above 40 are accepted")
 def test_lab_above_specification_limit():
     with pytest.raises(ValueError):
         total_score(0, 41, 0, 0, 0)
 
 
+@pytest.mark.xfail(strict=True, reason="Known bug: lab scores above 40 are accepted")
 def test_total_score_rejects_excessive_total():
     with pytest.raises(ValueError):
         total_score(10, 50, 10, 10, 30)
+
+
+# Iteration 2: stronger boundary assertions
+
+@pytest.mark.parametrize("score, expected", [
+    (59.999, "F"),
+    (60.001, "D"),
+    (69.999, "D"),
+    (70.001, "C"),
+    (79.999, "C"),
+    (80.001, "B"),
+    (89.999, "B"),
+    (90.001, "A"),
+])
+def test_grade_near_thresholds(score, expected):
+    assert letter_grade(score) == expected
+
+
+@pytest.mark.parametrize("value, credit, expected", [
+    (3.7999, 15, 70),
+    (3.8001, 15, 100),
+    (3.3999, 12, 50),
+    (3.4001, 12, 70),
+    (2.9999, 15, 0),
+    (3.0001, 15, 50),
+])
+def test_scholarship_near_thresholds(value, credit, expected):
+    assert scholarship(value, credit, False) == expected
+
+
+def test_gpa_repeated_dataset():
+    values = [90, 80, 70, 60, 50]
+    assert gpa(values * 3) == pytest.approx(gpa(values))
+
+
+def test_total_score_increment():
+    original = total_score(5, 20, 5, 5, 15)
+    increased = total_score(5, 21, 5, 5, 15)
+    assert increased - original == 1

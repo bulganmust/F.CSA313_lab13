@@ -94,3 +94,17 @@ def total_score(att, lab, quiz1, quiz2, exam):
 
 ## Generated output
 tests_ai2/test_calc.py
+
+## Iteration 2
+The initial test suite achieved 100% line coverage
+and 100% branch coverage. No lines are missing.
+
+Generate additional non-duplicate pytest tests
+to strengthen boundary-value analysis and
+specification-based assertions.
+
+Keep existing tests and known strict xfail markers.
+Do not modify calc.py.
+Return only additional Python test functions.
+
+The original source and current AI2 tests were provided.

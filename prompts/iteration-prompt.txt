@@ -1,0 +1,10 @@
+The initial test suite achieved 100% line coverage
+and 100% branch coverage. No lines are missing.
+
+Generate additional non-duplicate pytest tests
+to strengthen boundary-value analysis and
+specification-based assertions.
+
+Keep existing tests and known strict xfail markers.
+Do not modify calc.py.
+Return only additional Python test functions.
