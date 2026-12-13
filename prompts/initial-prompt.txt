@@ -1,0 +1,13 @@
+Generate a comprehensive pytest test suite for the
+provided Python module calc.py.
+
+Requirements:
+1. Follow the specification in the module docstring.
+2. Test all four functions.
+3. Include normal, boundary, and invalid input cases.
+4. Verify expected results and exception contracts.
+5. Aim for high line and branch coverage.
+6. Do not modify calc.py.
+7. Do not use Hypothesis or Pynguin.
+8. Do not add xfail markers initially.
+9. Return a complete runnable test_calc.py file.

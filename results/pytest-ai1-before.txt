@@ -1,0 +1,116 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0 -- /home/bulgan/lab13-autogen/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/bulgan/lab13-autogen
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.14.10, hypothesis-6.170.36
+collecting ... collected 76 items
+
+tests_ai1/test_calc.py::test_letter_grade_valid[0-F] PASSED              [  1%]
+tests_ai1/test_calc.py::test_letter_grade_valid[35-F] PASSED             [  2%]
+tests_ai1/test_calc.py::test_letter_grade_valid[59.99-F] PASSED          [  3%]
+tests_ai1/test_calc.py::test_letter_grade_valid[60-D] PASSED             [  5%]
+tests_ai1/test_calc.py::test_letter_grade_valid[65-D] PASSED             [  6%]
+tests_ai1/test_calc.py::test_letter_grade_valid[69.99-D] PASSED          [  7%]
+tests_ai1/test_calc.py::test_letter_grade_valid[70-C] PASSED             [  9%]
+tests_ai1/test_calc.py::test_letter_grade_valid[75-C] PASSED             [ 10%]
+tests_ai1/test_calc.py::test_letter_grade_valid[79.99-C] PASSED          [ 11%]
+tests_ai1/test_calc.py::test_letter_grade_valid[80-B] PASSED             [ 13%]
+tests_ai1/test_calc.py::test_letter_grade_valid[85-B] PASSED             [ 14%]
+tests_ai1/test_calc.py::test_letter_grade_valid[89.99-B] PASSED          [ 15%]
+tests_ai1/test_calc.py::test_letter_grade_valid[90-A] PASSED             [ 17%]
+tests_ai1/test_calc.py::test_letter_grade_valid[95-A] PASSED             [ 18%]
+tests_ai1/test_calc.py::test_letter_grade_valid[100-A] PASSED            [ 19%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[-1] PASSED             [ 21%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[-0.01] PASSED          [ 22%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[100.01] PASSED         [ 23%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[101] PASSED            [ 25%]
+tests_ai1/test_calc.py::test_gpa_valid[scores0-4.0] PASSED               [ 26%]
+tests_ai1/test_calc.py::test_gpa_valid[scores1-3.0] PASSED               [ 27%]
+tests_ai1/test_calc.py::test_gpa_valid[scores2-2.0] PASSED               [ 28%]
+tests_ai1/test_calc.py::test_gpa_valid[scores3-1.0] PASSED               [ 30%]
+tests_ai1/test_calc.py::test_gpa_valid[scores4-0.0] PASSED               [ 31%]
+tests_ai1/test_calc.py::test_gpa_valid[scores5-4.0] PASSED               [ 32%]
+tests_ai1/test_calc.py::test_gpa_valid[scores6-2.0] PASSED               [ 34%]
+tests_ai1/test_calc.py::test_gpa_valid[scores7-3.5] PASSED               [ 35%]
+tests_ai1/test_calc.py::test_gpa_valid[scores8-2.0] PASSED               [ 36%]
+tests_ai1/test_calc.py::test_gpa_valid[scores9-3.6666666666666665] PASSED [ 38%]
+tests_ai1/test_calc.py::test_gpa_empty PASSED                            [ 39%]
+tests_ai1/test_calc.py::test_gpa_invalid_scores[scores0] PASSED          [ 40%]
+tests_ai1/test_calc.py::test_gpa_invalid_scores[scores1] PASSED          [ 42%]
+tests_ai1/test_calc.py::test_gpa_invalid_scores[scores2] PASSED          [ 43%]
+tests_ai1/test_calc.py::test_gpa_invalid_scores[scores3] PASSED          [ 44%]
+tests_ai1/test_calc.py::test_gpa_order_independent PASSED                [ 46%]
+tests_ai1/test_calc.py::test_scholarship_rules[4.0-20-False-100] PASSED  [ 47%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.8-15-False-100] PASSED  [ 48%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.79-15-False-70] PASSED  [ 50%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.8-14-False-70] PASSED   [ 51%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.4-12-False-70] PASSED   [ 52%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.39-12-False-50] PASSED  [ 53%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.4-11-False-50] PASSED   [ 55%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.0-0-False-50] PASSED    [ 56%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.0-15-False-50] PASSED   [ 57%]
+tests_ai1/test_calc.py::test_scholarship_rules[2.99-20-False-0] PASSED   [ 59%]
+tests_ai1/test_calc.py::test_scholarship_rules[0.0-0-False-0] PASSED     [ 60%]
+tests_ai1/test_calc.py::test_scholarship_rules[4.0-0-False-50] PASSED    [ 61%]
+tests_ai1/test_calc.py::test_scholarship_rules[4.0-20-True-0] PASSED     [ 63%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.5-15-True-0] PASSED     [ 64%]
+tests_ai1/test_calc.py::test_scholarship_rules[3.0-10-True-0] PASSED     [ 65%]
+tests_ai1/test_calc.py::test_scholarship_invalid[-0.01-15] PASSED        [ 67%]
+tests_ai1/test_calc.py::test_scholarship_invalid[4.01-15] PASSED         [ 68%]
+tests_ai1/test_calc.py::test_scholarship_invalid[3.5--1] PASSED          [ 69%]
+tests_ai1/test_calc.py::test_scholarship_invalid[-1-0] PASSED            [ 71%]
+tests_ai1/test_calc.py::test_scholarship_invalid[5-20] PASSED            [ 72%]
+tests_ai1/test_calc.py::test_total_score_valid[values0-0] PASSED         [ 73%]
+tests_ai1/test_calc.py::test_total_score_valid[values1-100] PASSED       [ 75%]
+tests_ai1/test_calc.py::test_total_score_valid[values2-50] PASSED        [ 76%]
+tests_ai1/test_calc.py::test_total_score_valid[values3-10] PASSED        [ 77%]
+tests_ai1/test_calc.py::test_total_score_valid[values4-40] PASSED        [ 78%]
+tests_ai1/test_calc.py::test_total_score_valid[values5-10] PASSED        [ 80%]
+tests_ai1/test_calc.py::test_total_score_valid[values6-10] PASSED        [ 81%]
+tests_ai1/test_calc.py::test_total_score_valid[values7-30] PASSED        [ 82%]
+tests_ai1/test_calc.py::test_total_score_valid[values8-86] PASSED        [ 84%]
+tests_ai1/test_calc.py::test_total_score_invalid[values0] PASSED         [ 85%]
+tests_ai1/test_calc.py::test_total_score_invalid[values1] PASSED         [ 86%]
+tests_ai1/test_calc.py::test_total_score_invalid[values2] PASSED         [ 88%]
+tests_ai1/test_calc.py::test_total_score_invalid[values3] PASSED         [ 89%]
+tests_ai1/test_calc.py::test_total_score_invalid[values4] PASSED         [ 90%]
+tests_ai1/test_calc.py::test_total_score_invalid[values5] PASSED         [ 92%]
+tests_ai1/test_calc.py::test_total_score_invalid[values6] PASSED         [ 93%]
+tests_ai1/test_calc.py::test_total_score_invalid[values7] PASSED         [ 94%]
+tests_ai1/test_calc.py::test_total_score_invalid[values8] PASSED         [ 96%]
+tests_ai1/test_calc.py::test_total_score_invalid[values9] PASSED         [ 97%]
+tests_ai1/test_calc.py::test_lab_above_specification_limit FAILED        [ 98%]
+tests_ai1/test_calc.py::test_total_score_rejects_excessive_total FAILED  [100%]
+
+=================================== FAILURES ===================================
+______________________ test_lab_above_specification_limit ______________________
+
+    def test_lab_above_specification_limit():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc.py:158: Failed
+___________________ test_total_score_rejects_excessive_total ___________________
+
+    def test_total_score_rejects_excessive_total():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc.py:163: Failed
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.4-final-0 ________________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+Coverage JSON written to file results/cov-ai1-before.json
+=========================== short test summary info ============================
+FAILED tests_ai1/test_calc.py::test_lab_above_specification_limit - Failed: D...
+FAILED tests_ai1/test_calc.py::test_total_score_rejects_excessive_total - Fai...
+========================= 2 failed, 74 passed in 0.24s =========================
