@@ -157,3 +157,82 @@ Pynguin-ийн терминалын гаралтын файл хоосон
 - [Pynguin configuration](pynguin-report/pynguin-config.txt)
 - [Generated tests](tests_pynguin/test_calc.py)
 
+
+## B. Hypothesis — Property-based testing
+
+### B1. Property тест ба нуугдсан алдаа
+
+Hypothesis ашиглан нийт 25 property тест бичсэн.
+
+Шалгасан шинж чанарууд:
+
+- Range invariant
+- Output domain
+- Specification oracle
+- Exception contract
+- Monotonicity
+- Metamorphic property
+- Business rule
+
+total_score функцийн таван талбар бүрийн
+доод болон дээд хязгаарыг тус тусад нь
+шалгасан. Нэг талбарт хүчингүй утга үүсгэхдээ
+бусад дөрвөн талбарыг хүчинтэй мужид үлдээсэн.
+
+Эхний 12 property тест бүгд амжилттай болсон.
+
+| Үзүүлэлт | Эхний туршилт |
+|---|---:|
+| Passed | 12 |
+| Line coverage | 84.6% |
+| Branch coverage | 80.0% |
+| Нуугдсан алдаа | Илрээгүй |
+
+Алдааны гэрээг шалгах 13 property тест
+нэмсний дараа нуугдсан алдаа илэрсэн.
+
+| Үзүүлэлт | Үр дүн |
+|---|---:|
+| Нийт тест | 25 |
+| Passed | 24 |
+| Failed | 1 |
+| Хугацаа | 3.24 секунд |
+| Нуугдсан алдаа | Илэрсэн |
+
+### Илэрсэн алдаа
+
+Тест: test_lab_above_maximum
+
+Hypothesis shrinking хийж дараах
+counterexample-ийг автоматаар олсон.
+
+    att = 0
+    lab = 41
+    quiz1 = 0
+    quiz2 = 0
+    exam = 0
+
+Спецификациар лабораторийн оноо 0-40
+хооронд байх ёстой. lab=41 үед ValueError
+гарах ёстой боловч exception гараагүй.
+
+Бодит алдааны мэдээлэл:
+
+    Failed: DID NOT RAISE ValueError
+
+Hypothesis-ийн тайлбарт calc.py файлын
+64-р мөр зөвхөн унасан тестийн үед
+гүйцэтгэгдсэн гэж тэмдэглэгдсэн.
+
+Pynguin 94.9% line coverage, 93.3% branch
+coverage авсан боловч уг алдааг илрүүлээгүй.
+Hypothesis нь спецификацид суурилсан
+property ашиглан алдааг илрүүлсэн.
+
+calc.py эх кодыг өөрчлөөгүй.
+
+Нотолгоо:
+
+- [Hypothesis failing test](results/hypothesis-bug.txt)
+- [Bug reproduction](results/bug-reproduction.txt)
+

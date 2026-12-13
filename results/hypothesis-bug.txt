@@ -1,0 +1,75 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0 -- /home/bulgan/lab13-autogen/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/bulgan/lab13-autogen
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.14.10, hypothesis-6.170.36
+collecting ... collected 25 items
+
+tests_hypothesis/test_properties.py::test_grade_output_domain PASSED     [  4%]
+tests_hypothesis/test_properties.py::test_grade_matches_specification PASSED [  8%]
+tests_hypothesis/test_properties.py::test_grade_monotonicity PASSED      [ 12%]
+tests_hypothesis/test_properties.py::test_grade_invalid_score PASSED     [ 16%]
+tests_hypothesis/test_properties.py::test_gpa_range PASSED               [ 20%]
+tests_hypothesis/test_properties.py::test_gpa_matches_specification PASSED [ 24%]
+tests_hypothesis/test_properties.py::test_gpa_order_independent PASSED   [ 28%]
+tests_hypothesis/test_properties.py::test_scholarship_output_domain PASSED [ 32%]
+tests_hypothesis/test_properties.py::test_scholarship_violation_rule PASSED [ 36%]
+tests_hypothesis/test_properties.py::test_scholarship_matches_specification PASSED [ 40%]
+tests_hypothesis/test_properties.py::test_total_score_range PASSED       [ 44%]
+tests_hypothesis/test_properties.py::test_total_score_matches_sum PASSED [ 48%]
+tests_hypothesis/test_properties.py::test_att_below_minimum PASSED       [ 52%]
+tests_hypothesis/test_properties.py::test_att_above_maximum PASSED       [ 56%]
+tests_hypothesis/test_properties.py::test_lab_below_minimum PASSED       [ 60%]
+tests_hypothesis/test_properties.py::test_lab_above_maximum FAILED       [ 64%]
+tests_hypothesis/test_properties.py::test_quiz1_below_minimum PASSED     [ 68%]
+tests_hypothesis/test_properties.py::test_quiz1_above_maximum PASSED     [ 72%]
+tests_hypothesis/test_properties.py::test_quiz2_below_minimum PASSED     [ 76%]
+tests_hypothesis/test_properties.py::test_quiz2_above_maximum PASSED     [ 80%]
+tests_hypothesis/test_properties.py::test_exam_below_minimum PASSED      [ 84%]
+tests_hypothesis/test_properties.py::test_exam_above_maximum PASSED      [ 88%]
+tests_hypothesis/test_properties.py::test_gpa_empty_input PASSED         [ 92%]
+tests_hypothesis/test_properties.py::test_scholarship_invalid_gpa PASSED [ 96%]
+tests_hypothesis/test_properties.py::test_scholarship_invalid_credits PASSED [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_lab_above_maximum ____________________________
+
+    @settings(max_examples=300)
+>   @given(valid_components(), above_limit(40))
+                   ^^^
+
+tests_hypothesis/test_properties.py:214: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests_hypothesis/test_properties.py:216: in test_lab_above_maximum
+    assert_invalid_component(values, "lab", invalid)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = {'att': 0, 'exam': 0, 'lab': 0, 'quiz1': 0, ...}, field = 'lab'
+invalid = 41
+
+    def assert_invalid_component(values, field, invalid):
+        arguments = dict(values)
+        arguments[field] = invalid
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+E       Failing test case: test_lab_above_maximum(
+E           values={'att': 0,
+E            'lab': 0,
+E            'quiz1': 0,
+E            'quiz2': 0,
+E            'exam': 0},  # or any other generated value
+E           invalid=41,
+E       )
+E       Explanation:
+E           These lines were always and only run by failing test cases:
+E               /home/bulgan/lab13-autogen/calc.py:64
+
+tests_hypothesis/test_properties.py:187: Failed
+================================== Hypothesis ==================================
+`git apply .hypothesis/patches/2026-12-14--4ebe60e3.patch` to add failing test cases to your code.
+=========================== short test summary info ============================
+FAILED tests_hypothesis/test_properties.py::test_lab_above_maximum - Failed: ...
+========================= 1 failed, 24 passed in 3.24s =========================
