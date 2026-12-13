@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0 -- /home/bulgan/lab13-autogen/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/bulgan/lab13-autogen/bonus2
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.14.10, hypothesis-6.170.36
+collecting ... collected 14 items
+
+tests_pynguin/test_booking_ai.py::test_0 PASSED                          [  7%]
+tests_pynguin/test_booking_ai.py::test_1 PASSED                          [ 14%]
+tests_pynguin/test_booking_ai.py::test_2 PASSED                          [ 21%]
+tests_pynguin/test_booking_ai.py::test_3 PASSED                          [ 28%]
+tests_pynguin/test_booking_ai.py::test_4 PASSED                          [ 35%]
+tests_pynguin/test_booking_ai.py::test_5 PASSED                          [ 42%]
+tests_pynguin/test_booking_ai.py::test_6 PASSED                          [ 50%]
+tests_pynguin/test_booking_ai.py::test_7 PASSED                          [ 57%]
+tests_pynguin/test_booking_ai.py::test_8 PASSED                          [ 64%]
+tests_pynguin/test_booking_ai.py::test_9 PASSED                          [ 71%]
+tests_pynguin/test_booking_ai.py::test_10 PASSED                         [ 78%]
+tests_pynguin/test_booking_ai.py::test_11 PASSED                         [ 85%]
+tests_pynguin/test_booking_ai.py::test_12 PASSED                         [ 92%]
+tests_pynguin/test_booking_ai.py::test_13 PASSED                         [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.4-final-0 ________________
+
+Name            Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------
+booking_ai.py      27      1     22      1    96%   13
+-----------------------------------------------------------
+TOTAL              27      1     22      1    96%
+Coverage JSON written to file results/cov-pynguin.json
+============================== 14 passed in 0.14s ==============================

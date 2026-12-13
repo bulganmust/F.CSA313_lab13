@@ -1,0 +1,94 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0 -- /home/bulgan/lab13-autogen/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/bulgan/lab13-autogen/bonus2
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.14.10, hypothesis-6.170.36
+collecting ... collected 74 items
+
+tests_ai1/test_booking_ai.py::test_passenger_capacity[5-1-True] PASSED   [  1%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[5-5-True] PASSED   [  2%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[5-6-False] PASSED  [  4%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[0-1-False] PASSED  [  5%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[5-0-False] PASSED  [  6%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[5--1-False] PASSED [  8%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[-1-1-False] PASSED [  9%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[1-1-True] PASSED   [ 10%]
+tests_ai1/test_booking_ai.py::test_passenger_capacity[100-99-True] PASSED [ 12%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[50-10-True] PASSED     [ 13%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[50-50-True] PASSED     [ 14%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[50-50.1-False] PASSED  [ 16%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[0-1-False] PASSED      [ 17%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[50-0-False] PASSED     [ 18%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[50--1-False] PASSED    [ 20%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[-1-1-False] PASSED     [ 21%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[0.5-0.5-True] PASSED   [ 22%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[10.5-10.4-True] PASSED [ 24%]
+tests_ai1/test_booking_ai.py::test_cargo_capacity[10.5-10.6-False] PASSED [ 25%]
+tests_ai1/test_booking_ai.py::test_invalid_status[CLOSED] PASSED         [ 27%]
+tests_ai1/test_booking_ai.py::test_invalid_status[CANCELLED] PASSED      [ 28%]
+tests_ai1/test_booking_ai.py::test_invalid_status[FULL] PASSED           [ 29%]
+tests_ai1/test_booking_ai.py::test_invalid_status[open] PASSED           [ 31%]
+tests_ai1/test_booking_ai.py::test_invalid_status[] PASSED               [ 32%]
+tests_ai1/test_booking_ai.py::test_invalid_status[None] PASSED           [ 33%]
+tests_ai1/test_booking_ai.py::test_invalid_status[True] PASSED           [ 35%]
+tests_ai1/test_booking_ai.py::test_invalid_status[1] PASSED              [ 36%]
+tests_ai1/test_booking_ai.py::test_invalid_request_type[DELIVERY] PASSED [ 37%]
+tests_ai1/test_booking_ai.py::test_invalid_request_type[TAXI] PASSED     [ 39%]
+tests_ai1/test_booking_ai.py::test_invalid_request_type[passenger] PASSED [ 40%]
+tests_ai1/test_booking_ai.py::test_invalid_request_type[] PASSED         [ 41%]
+tests_ai1/test_booking_ai.py::test_invalid_request_type[None] PASSED     [ 43%]
+tests_ai1/test_booking_ai.py::test_invalid_request_type[True] PASSED     [ 44%]
+tests_ai1/test_booking_ai.py::test_invalid_request_type[1] PASSED        [ 45%]
+tests_ai1/test_booking_ai.py::test_invalid_route[False] PASSED           [ 47%]
+tests_ai1/test_booking_ai.py::test_invalid_route[None] PASSED            [ 48%]
+tests_ai1/test_booking_ai.py::test_invalid_route[0] PASSED               [ 50%]
+tests_ai1/test_booking_ai.py::test_invalid_route[1] PASSED               [ 51%]
+tests_ai1/test_booking_ai.py::test_invalid_route[True] PASSED            [ 52%]
+tests_ai1/test_booking_ai.py::test_invalid_route[route5] PASSED          [ 54%]
+tests_ai1/test_booking_ai.py::test_invalid_route[route6] PASSED          [ 55%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[True-available_seats] PASSED [ 56%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[True-passenger_count] PASSED [ 58%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[False-available_seats] PASSED [ 59%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[False-passenger_count] PASSED [ 60%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[None-available_seats] PASSED [ 62%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[None-passenger_count] PASSED [ 63%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[2-available_seats] PASSED [ 64%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[2-passenger_count] PASSED [ 66%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[1.5-available_seats] PASSED [ 67%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[1.5-passenger_count] PASSED [ 68%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[-1-available_seats] PASSED [ 70%]
+tests_ai1/test_booking_ai.py::test_invalid_passenger_fields[-1-passenger_count] PASSED [ 71%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[True-available_weight] PASSED [ 72%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[True-cargo_weight] PASSED [ 74%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[False-available_weight] PASSED [ 75%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[False-cargo_weight] PASSED [ 77%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[None-available_weight] PASSED [ 78%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[None-cargo_weight] PASSED [ 79%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[10-available_weight] PASSED [ 81%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[10-cargo_weight] PASSED [ 82%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[-1-available_weight] PASSED [ 83%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[-1-cargo_weight] PASSED [ 85%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[nan-available_weight] PASSED [ 86%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[nan-cargo_weight] PASSED [ 87%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[inf-available_weight] PASSED [ 89%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[inf-cargo_weight] PASSED [ 90%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[-inf-available_weight] PASSED [ 91%]
+tests_ai1/test_booking_ai.py::test_invalid_cargo_fields[-inf-cargo_weight] PASSED [ 93%]
+tests_ai1/test_booking_ai.py::test_passenger_invalid_cargo_field PASSED  [ 94%]
+tests_ai1/test_booking_ai.py::test_cargo_invalid_passenger_field PASSED  [ 95%]
+tests_ai1/test_booking_ai.py::test_default_capacity[PASSENGER] PASSED    [ 97%]
+tests_ai1/test_booking_ai.py::test_default_capacity[CARGO] PASSED        [ 98%]
+tests_ai1/test_booking_ai.py::test_large_integer_cargo PASSED            [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.4-final-0 ________________
+
+Name            Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------
+booking_ai.py      27      0     22      0   100%
+-----------------------------------------------------------
+TOTAL              27      0     22      0   100%
+Coverage JSON written to file results/cov-ai1.json
+============================== 74 passed in 0.18s ==============================

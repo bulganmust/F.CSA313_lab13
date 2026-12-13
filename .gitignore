@@ -10,3 +10,13 @@ starter.zip
 .DS_Store
 .idea/
 .vscode/
+
+# Generated local artifacts
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.coverage
+mutants/
+*.pyc

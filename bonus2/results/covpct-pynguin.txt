@@ -1,0 +1,1 @@
+results/cov-pynguin.json: Line 26/27 = 96.3%  Branch 21/22 = 95.5%

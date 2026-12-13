@@ -1,0 +1,1 @@
+results/cov-hypothesis.json: Line 27/27 = 100.0%  Branch 22/22 = 100.0%

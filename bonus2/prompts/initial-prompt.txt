@@ -1,0 +1,17 @@
+Generate a comprehensive pytest test suite for booking_ai.py.
+
+Business requirements:
+- Only OPEN trips accept requests.
+- Request type must be PASSENGER or CARGO.
+- route_matched must be exactly True.
+- Passenger count must be a positive integer within available seats.
+- Cargo weight must be positive and finite within available capacity.
+- Invalid input must return False without raising exceptions.
+- Boolean values must not be accepted as numeric capacity.
+- All capacity fields must have valid types and non-negative values.
+
+Include normal, boundary, invalid input and business rule tests.
+Aim for 100% line and branch coverage.
+Do not modify booking_ai.py.
+Do not use Hypothesis or Pynguin.
+Return a complete runnable pytest file.
